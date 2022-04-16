@@ -5,7 +5,7 @@ Es un proyecto que inicio durante tiempo de pandemia para evitar reunirse en cas
 **Toda participación es bienvenida siempre que cumpla con la norma de conducta y las reglas de juego establecidas.**
 
 Sin mas aqui un menu de algunas páginas que podrian ser de tu interes:
-* Primeros pasos
+* [Primeros pasos](https://github.com/dungeoncraftgt/wiki/wiki/Primeros-pasos)
 * Norma de conducta
 * Reglas de juego
 * Redes sociales
