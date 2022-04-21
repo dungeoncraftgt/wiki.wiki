@@ -2,18 +2,28 @@
 
 Ahora que comenzaras andar por todo DungeonCraft Guatemala, acá una guía paso a paso por si no encuentras por donde iniciar:
 
-## Ingresar a DISCORD
+## 1. Ingresar a DISCORD
 
-### No tengo usuario en Discord
+### 1.1 No tengo usuario en Discord
 
 **IMPORTANTE**
 
 Debes tener usuario en la plataforma Discord para que puedas ingresar en el server de chat de DungeonCraft Guatemala donde se alojan los avisos y principales interacciones con la comunidad, como aqui abordaremos únicamente temas relacionados al server, te recomendamos ir a  [**Crear cuenta en Discord**](https://support.discord.com/hc/es/articles/360033931551-Primeros-pasos) y luego regreses aquí.
 
-### Si tengo usuario en Discord
+### 1.2 Si tengo usuario en Discord
 
 Ya que tu si tienes cuenta en Discord y para no despegarte de este paso a paso abre en otra pestaña esta [invitación al server](https://discord.gg/EmYMWBcQA8). 
 
-## Primeros ingreso al Discord DugeonCraft GT.
+#### 1.2.1 Primeros ingreso al Discord DugeonCraft GT.
+
+* Al ingresar tendras una vista de los canales públicos `#bienvenidos` y `#reglas`.
+** `#bienvenidos` : En este canal encontraras un mensaje muy similar a la siguiente captura, un proceso lógico es que leas las ultimas reglas del servidor que por el momento se encuentran en la version 1.4 y luego colocas tu nombre de jugador en `#gamertang`. 
+** `#reglas` : La versión de las reglas se encuentran en server 1.4 puedas verlas a mayor detalle en [Discord](https://discord.com/channels/887435554931736657/887453101026574426) o visita la página dedicada a ello la encontraras como _Reglamento Oficial_.
+** `#gamertang` : Aqui colocaras el **nombre de tu perfil**, si no tienes seguridad de cual es puede ir a revisar en [tu perfil de minecraft](https://www.minecraft.net/es-es/profile) en la sección de información de perfil, algo similar a la siguiente captura:
+*** Este último paso tiene un detalle, si eres usuario de: 
+**** [**Minecraft Bedrock**](https://www.minecraft.net/es-es/get-minecraft) escribe: (_nombre) por ejemplo: _lOlivetGT
+**** [**Minecraft JAVA**](https://www.minecraft.net/es-es/get-minecraft) escribe: (nombre) por ejemplo: lolivetGT
+
+
 
 
