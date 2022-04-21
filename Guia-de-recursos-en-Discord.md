@@ -11,3 +11,7 @@
 `😎⎢sugerencias `: Ideas relacionadas al juego o al servidor de discord, favor antes de sugerir algo, revisar y leer los canales importantes para verificar que este no exista.
 
 # Bots instalados
+
+***
+
+> **👩‍🔧 PÁGINA EN CONSTRUCCIÓN**
