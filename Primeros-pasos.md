@@ -17,11 +17,17 @@ Ya que tu si tienes cuenta en Discord y para no despegarte de este paso a paso a
 #### 1.2.1 Primeros ingreso al Discord DugeonCraft GT.
 
 * Al ingresar tendras una vista de los canales públicos `#bienvenidos` y `#reglas`.
+
 ** `#bienvenidos` : En este canal encontraras un mensaje muy similar a la siguiente captura, un proceso lógico es que leas las ultimas reglas del servidor que por el momento se encuentran en la version 1.4 y luego colocas tu nombre de jugador en `#gamertang`. 
+
 ** `#reglas` : La versión de las reglas se encuentran en server 1.4 puedas verlas a mayor detalle en [Discord](https://discord.com/channels/887435554931736657/887453101026574426) o visita la página dedicada a ello la encontraras como _Reglamento Oficial_.
+
 ** `#gamertang` : Aqui colocaras el **nombre de tu perfil**, si no tienes seguridad de cual es puede ir a revisar en [tu perfil de minecraft](https://www.minecraft.net/es-es/profile) en la sección de información de perfil, algo similar a la siguiente captura:
+
 *** Este último paso tiene un detalle, si eres usuario de: 
+
 **** [**Minecraft Bedrock**](https://www.minecraft.net/es-es/get-minecraft) escribe: (_nombre) por ejemplo: _lOlivetGT
+
 **** [**Minecraft JAVA**](https://www.minecraft.net/es-es/get-minecraft) escribe: (nombre) por ejemplo: lolivetGT
 
 
