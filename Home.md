@@ -15,6 +15,6 @@ Otras páginas interesantes:
 * Comandos
 * Tienda de rangos
 
-**¡No te olvides!** de siempre estar al pendiente del canal de `#Avisos` en [Discord](https://discord.gg/EmYMWBcQA8).
+**¡No te olvides!** de siempre estar al pendiente del canal de `#📢⎢avisos` en [Discord](https://discord.gg/EmYMWBcQA8).
 
 > **DISCLAIMER:** Este es un servidor privado de juego para Minecraft por lo cual no es un espacio administrado por Mojang, aunque nos apegamos a las normas comunitarias establecidas para el uso de [Minecraft en servidores privados](https://www.minecraft.net/es-es/community).
