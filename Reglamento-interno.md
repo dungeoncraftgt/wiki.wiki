@@ -36,6 +36,6 @@
 
 1. Los moderadores podrán mutear, aislar, banear(con permiso) a cualquier jugador que crea conveniente banearlo. 
 
-> **NOTA: ** Si el baneo fue injustificado y tienes como demostrarlo, hablarle al owner por privado, pero si haces esto cuidado, ya que si fue justificado la accion del moderador, solo conseguiras que tu penalizacion sea alargada o permanente.
+> **NOTA:** Si el baneo fue injustificado y tienes como demostrarlo, hablarle al owner por privado, pero si haces esto cuidado, ya que si fue justificado la accion del moderador, solo conseguiras que tu penalizacion sea alargada o permanente.
 
 2. Tambien existe un bot automático instalado en discord, se encargara de mutear o banear (dependiendo de la gravedad de sus actos) a cualquiera que rompa las reglas de chat y/o canales, totalmente prohibido hablarle al OWNER o a los Moderadores para que lo desbaneen o desmuteen, esto solo provocara que el tiempo aumente.
