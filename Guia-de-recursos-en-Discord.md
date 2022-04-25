@@ -16,6 +16,16 @@
 
 * [Koya](https://koya.gg/): Sus funciones principales estan en el baneo automatico, asi que ten cuidado o apareceras en la sección de 🗑[`Bot Trash`](https://discord.com/channels/887435554931736657/963451773505388584).
 
+# Recursos como Reino (Kingdom)
+
+## Recursos por defecto
+
+- **Canal de audio:** Este canal es privado y de uso exclusivo para miembros del kingdom por eso es importante que coloques los nametags de cada uno en [`#👑⎢all-kingdoms`](https://discord.com/channels/887435554931736657/958165563383885834).
+
+## Recursos por petición
+
+- **Canal de chat:** Este canal debe ser solicitado en [`#❓⎢preguntas`](https://discord.com/channels/887435554931736657/902981953454768229) sera un canal privado y de uso exclusivo para mienbros del kingdom que lo solicita. **IMPORTANTE:** Mencionar que debe ser usado con cierta regularidad, ya que si el canal no tiene movimiento en 1 mes sera borrado. 
+
 ***
 
 > **👩‍🔧 PÁGINA EN CONSTRUCCIÓN**
