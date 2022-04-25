@@ -1,4 +1,4 @@
-# Sobre los datos del server DungeoncraftGT
+# Sobre el server
 
 ## ¿Donde esta la ip del server? 
   - Tienes dos opciones:
