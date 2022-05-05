@@ -16,7 +16,15 @@ Hay una matematica detras de esta barra y no te preocupes es bien simple. Y es q
 
 **_entre mas niveles que tienes mas souls o almas obtendras_**. 🧟‍♂️🤺
 
-> **¡Asi que animate!** y comienza a pasearte a las dungeons y comienza a cazar mobs.
+> **¡Asi que animate!** y comienza a pasearte a las dungeons y a cazar mobs.
+
+## Mejorador de maestrias
+
+Esta sección siempre la encuentras del menu RPG, la ubicaras en con el icono del libro y una pluma. Algo a recalcar es que las souls son un tipo de monega en Skills Pro para intercambiar en habilidades.
+
+## Mejorando las estadisticas
+
+Esta sección podras intercambiar tus souls por aumentar tu destreza, fuerza, defensa y .
 
 ***
 
