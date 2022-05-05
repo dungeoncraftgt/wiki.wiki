@@ -8,7 +8,7 @@ Si vas a configurar por primera vez tu skills pro tendras que ingresar el comand
 
 ¡Elige sabiamente! 🤸🏿‍♀️ 🤸🏿 🤸🏿‍♂️
 
-**Barra de mana** : una vez elijas tu habilidad principal debes ubicar la barra de Mana esta esta ubicada en la parte inferior de la pantalla y son unas barritas que se iran llenando conforme mates mobs en el mundo. Esta es para liberar el verdadero poder de tu habilidad cuando logres el nivel 20, ya te enseñaremos como activarla mas adelante.
+* **Barra de mana** : una vez elijas tu habilidad principal debes ubicar la barra de Mana esta esta ubicada en la parte inferior de la pantalla y son unas barritas que se iran llenando conforme mates mobs en el mundo. Esta es para liberar el verdadero poder de tu habilidad cuando logres el nivel 20, ya te enseñaremos como activarla mas adelante.
 
 * **Barra de kills** : esta ubicada en la barra superior y te muesta el nivel en el que te encuentras, la cantidad de experiencia que vas desarrollando para subir al siguiente nivel y la cantidad de souls o almas que has optenido. 
 
