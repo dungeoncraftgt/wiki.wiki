@@ -1,6 +1,6 @@
 ### Primera vez configurando Skills Pro
 
-Si vas a configurar por primera vez tu skills pro tendras que ingresar el comando `/menu` y seleccionar el `**menu RPG**` que por el momento utiliza un icono del totem justo debajo de la espada. Aqui eliges el tipo de habilidad, como vas comenzando solo tendras dos opciones que serian:
+Si vas a configurar por primera vez tu skills pro tendras que ingresar el comando `/menu` y seleccionar el **`menu RPG`** que por el momento utiliza un icono del totem justo debajo de la espada. Aqui eliges el tipo de habilidad, como vas comenzando solo tendras dos opciones que serian:
 
 * 🏹 **Arbalista**: Que es el icono de arco y literalmente es que te volveras un master en el arte del uso del arco. 
 
