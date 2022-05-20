@@ -42,7 +42,7 @@ Ya que tu si tienes cuenta en Discord y para no despegarte de este paso a paso a
 
 Tu primera pantalla al lograr ingresar al server sera en el login aqui te pedira el registro de una contraseña, lee el chat de juego y sigue la indicación de `/register tu_contraseña` la cual te pedira de aqui en adelante cada que ingreses al server de aqui en adelante como `/login tu_contraseña`. 
 
-     ⚠️ **IMPORTANTE:** NO la olvides de lo contrario tendras que esperar a que lolivetGT quien es el owner o administrador principal tenga chance de resetear la contraseña de tu cuenta, pidelo de buena manera en el Discord en `#🔓│ipypuerto`. 
+> ⚠️ **IMPORTANTE:** NO la olvides de lo contrario tendras que esperar a que lolivetGT quien es el owner o administrador principal tenga chance de resetear la contraseña de tu cuenta, pidelo de buena manera en el Discord en `#🔓│ipypuerto`. 
 
 #### 1.3.1 Etapa del **INICIADO**
 
