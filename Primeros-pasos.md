@@ -28,8 +28,30 @@ Ya que tu si tienes cuenta en Discord y para no despegarte de este paso a paso a
 
       - [**Minecraft JAVA**](https://www.minecraft.net/es-es/get-minecraft) escribe: (nombre) por ejemplo: lolivetGT
 
+  - `#🔓│ipypuerto` : En este canal encontraras la información para configurar el server.
+     
+      - Si eres **Bedrock**: 
 
-***
+           - **IP:** mc.dungeoncraftgt.xyz
 
-> **👩‍🔧 PÁGINA EN CONSTRUCCIÓN**
+           - **Puerto:** 25575
 
+      - Si eres **JAVA** : mc.dungeoncraftgt.xyz:25575
+
+### 1.3 Primer ingreso al server de juegos.
+
+Tu primera pantalla al lograr ingresar al server sera en el login aqui te pedira el registro de una contraseña, lee el chat de juego y sigue la indicación de `/register tu_contraseña` la cual te pedira de aqui en adelante cada que ingreses al server de aqui en adelante como `/login tu_contraseña`. 
+
+     ⚠️ **IMPORTANTE:** NO la olvides de lo contrario tendras que esperar a que lolivetGT quien es el owner o administrador principal tenga chance de resetear la contraseña de tu cuenta, pidelo de buena manera en el Discord en `#🔓│ipypuerto`. 
+
+#### 1.3.1 Etapa del **INICIADO**
+
+Te encontraras en el spawn en Dungeoncraft GT existe un nivel de ranking y prestigio de juego que puedes ir consiguiendo si haces buen uso de todos los recursos del mundo. 
+
+Antes de ingresar al survival por medio del portal de la cascada, deberias adquirir tu primera armadura y materiales de apoyo.
+
+Eso lo lograras subiendo de rango con el comando `/rankup`, entonces al lado de tu nombre apareceras como **INICIADO**. Una vez ahi reclama tu primer kit ingresando a `/menu` y de ahi selecciona el icono de la espada y luego cliquea en la primera opción.
+
+Ya con ello puedes ir al mundo de survival, busca el ingreso por la fuente y luego entra a la cascada. 
+
+[**Primera vez en Survival***](https://github.com/dungeoncraftgt/wiki/wiki/%C2%A1Primera-vez-en-Survival!)
